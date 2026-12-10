@@ -7,7 +7,7 @@ st.set_page_config(page_title="Match Results & Logs", layout="wide")
 
 st.title("🎮 Season 2 Match Results & Game Logs")
 
-conn = sqlite3.connect("mahjong_league.db")
+conn = sqlite3.connect("S1S2mahjong_league.db")
 
 try:
     df_games = pd.read_sql_query("SELECT * FROM game_log", conn)

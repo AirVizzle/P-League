@@ -7,7 +7,7 @@ st.set_page_config(page_title="Season 2 Details & Progress", layout="wide")
 
 st.title("🀄 Season 2: Detailed Breakdown")
 
-conn = sqlite3.connect("mahjong_league.db")
+conn = sqlite3.connect("S1S2mahjong_league.db")
 
 # Read tables
 try:

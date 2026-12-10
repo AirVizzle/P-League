@@ -8,7 +8,7 @@ st.set_page_config(page_title="All-Time Player Stats", layout="wide")
 st.title("👤 All-Time Player Statistics")
 
 # Connect to local SQLite database
-conn = sqlite3.connect("mahjong_league.db")
+conn = sqlite3.connect("S1S2mahjong_league.db")
 
 
 # Helper function to check if a table exists in SQLite

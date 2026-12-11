@@ -91,7 +91,15 @@ page = st.sidebar.radio(
 if page == "Season 3 (Current)":
     st.title("🀄 P League Analytics Engine - Season 3")
     st.markdown("Live Elo standings, player superlatives, and match history tracking.")
+    st.info("""
+    **Welcome to the P League Analytics Hub** — the official stat tracker and data platform for P League, a competitive Riichi Mahjong league modeled on M-League rules.
 
+    **What You Can Explore Here:**
+    - **Current Season Standings & Elo Ratings:** Live player rankings, total points, and Elo trajectories synced directly from league match logs.
+    - **Season Superlatives & Milestones:** League leaders across win rates, deal-in avoidance, highest single-game scores, and notable hand achievements.
+    - **Interactive Power BI Analytics:** Visual reports breaking down winning hand patterns, player efficiency, call conversion rates, and cumulative league points.
+    - **All-Time Player Profiles & Archives:** Complete historical records, game results, and hand-by-hand logs across the current season and past seasons.
+    """)
     try:
         roster, mvp_log, match_history = load_season_data()
 
@@ -145,6 +153,16 @@ elif page == "Power BI Analytics":
     st.caption(
         "End-to-end telemetry pipeline: Mahjong Soul Replay Logs → Python → PostgreSQL → Power BI"
     )
+
+    st.info("""
+    **How to Read & Explore This Dashboard:**
+    Every P League match is logged hand-by-hand—similar to play-by-play sports analytics. Use the `< 1 of 3 >` arrows at the bottom of the report to switch pages, or click any chart slice, bar, or player name to filter the visuals live:
+
+    - **Page 1 – Main Stats:** Shows *how* hands are won—whether a player won off an opponent's discard (**Ron**), drew their own winning tile (**Tsumo**), or played to a tie (**Exhaustive Draw**)—alongside the most common winning hand patterns (**Yaku**) and average hand value (**Han**).
+    - **Page 2 – Player Stats:** Compares individual player performance, balancing how often a player wins hands (**Win Rate**) against how often they give up a winning tile to an opponent (**Deal-In Rate**), plus how reliably they convert aggressive plays into points.
+    - **Page 3 – Match & Tempo Deep Dive:** Tracks game momentum, comparing dealer (**Oya**) vs. non-dealer (**Ko**) scoring power, high-value hand tiers, and cumulative league points (**UMA**) over time.
+    """)
+
     st.divider()
 
     power_bi_url = (

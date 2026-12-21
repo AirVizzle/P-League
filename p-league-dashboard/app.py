@@ -156,11 +156,12 @@ elif page == "Power BI Analytics":
 
     st.info("""
     **How to Read & Explore This Dashboard:**
-    Every P League match is logged hand-by-hand—similar to play-by-play sports analytics. Use the `< 1 of 3 >` arrows at the bottom of the report to switch pages, or click any chart slice, bar, or player name to filter the visuals live:
+    Every P League match is logged hand by hand, similar to play by play sports analytics. Use the `< 1 of 4 >` arrows at the bottom of the report to switch pages, or click any chart slice, bar or player name to filter the visuals live:
 
-    - **Page 1 – Main Stats:** Shows *how* hands are won—whether a player won off an opponent's discard (**Ron**), drew their own winning tile (**Tsumo**), or played to a tie (**Exhaustive Draw**)—alongside the most common winning hand patterns (**Yaku**) and average hand value (**Han**).
-    - **Page 2 – Player Stats:** Compares individual player performance, balancing how often a player wins hands (**Win Rate**) against how often they give up a winning tile to an opponent (**Deal-In Rate**), plus how reliably they convert aggressive plays into points.
-    - **Page 3 – Match & Tempo Deep Dive:** Tracks game momentum, comparing dealer (**Oya**) vs. non-dealer (**Ko**) scoring power, high-value hand tiers, and cumulative league points (**UMA**) over time.
+    • **Page 1: Main Stats:** Shows *how* hands are won, including whether a player won off an opponent's discard (**Ron**), drew their own winning tile (**Tsumo**) or played to a tie (**Exhaustive Draw**), alongside the most common winning hand patterns (**Yaku**) and average hand value (**Han**).
+    • **Page 2: Player Stats:** Compares individual player performance, balancing how often a player wins hands (**Win Rate**) against how often they give up a winning tile to an opponent (**Deal In Rate**), plus how reliably they convert aggressive plays into points.
+    • **Page 3: Match & Tempo Deep Dive:** Tracks game momentum by comparing dealer (**Oya**) vs. non dealer (**Ko**) scoring power, high value hand tiers and cumulative league points (**UMA**) over time.
+    • **Page 4: Tile Telemetry & Discard Tendencies:** Breaks down every logged tile discard to show hand building flexibility (**Tsumogiri** drawn tile discards vs. **Tedashi** hand tile discards), turn by turn action spikes (**Riichi** and open calls), tile category frequencies (**Honors**, **Terminals** and **Simples**) and the top 10 most discarded tiles across the league.
     """)
 
     st.divider()

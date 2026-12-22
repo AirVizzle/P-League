@@ -176,6 +176,7 @@ elif page == "Power BI Analytics":
 -  **Page 1 – Main Stats:** Most common winning Yaku, overall hand outcomes (Ron, Tsumo, Exhaustive Draw), and league-wide Han averages.
 -  **Page 2 – Player Stats:** Full player leaderboard, 1st–4th rank placement distributions, Efficiency & Playstyle quadrant matrix, Riichi conversion, and Open Call conversion.
 - ️ **Page 3 – Match & Tempo Deep Dive:** Dealer vs. Non-Dealer scoring efficiency, winning hand value brackets (Under 3,900 through Yakuman), East/South round tempo, and cumulative UMA trajectories.
+-  **Page 4 - Page 4: Tile Telemetry & Discard Tendencies: Tsumogiri vs. Tedashi discard rates, turn by turn Riichi and call timelines, tile category breakdowns (Honors, Terminals and Simples) and the top 10 most discarded tiles.
 -  **Direct Link:** [Open Full-Screen Power BI Report in New Tab](https://app.powerbi.com/view?r=eyJrIjoiNzhmNjgyOGQtNmEyZC00ZGQ4LWEzM2ItMTFhMjA0N2FmNzM1IiwidCI6IjdjNjZkMDU4LTZhODEtNDk3NS1hNjBiLWQ4NzFiZmY1MjhjMyJ9)
     """)
 

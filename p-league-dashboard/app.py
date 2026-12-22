@@ -154,15 +154,7 @@ elif page == "Power BI Analytics":
         "End-to-end telemetry pipeline: Mahjong Soul Replay Logs → Python → PostgreSQL → Power BI"
     )
 
-    st.info("""
-    **How to Read & Explore This Dashboard:**
-    Every P League match is logged hand by hand, similar to play by play sports analytics. Use the `< 1 of 4 >` arrows at the bottom of the report to switch pages, or click any chart slice, bar or player name to filter the visuals live:
 
-    • **Page 1: Main Stats:** Shows *how* hands are won, including whether a player won off an opponent's discard (**Ron**), drew their own winning tile (**Tsumo**) or played to a tie (**Exhaustive Draw**), alongside the most common winning hand patterns (**Yaku**) and average hand value (**Han**).
-    • **Page 2: Player Stats:** Compares individual player performance, balancing how often a player wins hands (**Win Rate**) against how often they give up a winning tile to an opponent (**Deal In Rate**), plus how reliably they convert aggressive plays into points.
-    • **Page 3: Match & Tempo Deep Dive:** Tracks game momentum by comparing dealer (**Oya**) vs. non dealer (**Ko**) scoring power, high value hand tiers and cumulative league points (**UMA**) over time.
-    • **Page 4: Tile Telemetry & Discard Tendencies:** Breaks down every logged tile discard to show hand building flexibility (**Tsumogiri** drawn tile discards vs. **Tedashi** hand tile discards), turn by turn action spikes (**Riichi** and open calls), tile category frequencies (**Honors**, **Terminals** and **Simples**) and the top 10 most discarded tiles across the league.
-    """)
 
     st.divider()
 
@@ -181,17 +173,17 @@ elif page == "Power BI Analytics":
 
     st.subheader("🧭 DASHBOARD NAVIGATION GUIDE")
     st.markdown("""
-- 📈 **Page 1 – Main Stats:** Most common winning Yaku, overall hand outcomes (Ron, Tsumo, Exhaustive Draw), and league-wide Han averages.
-- 👤 **Page 2 – Player Stats:** Full player leaderboard, 1st–4th rank placement distributions, Efficiency & Playstyle quadrant matrix, Riichi conversion, and Open Call conversion.
-- ⏱️ **Page 3 – Match & Tempo Deep Dive:** Dealer vs. Non-Dealer scoring efficiency, winning hand value brackets (Under 3,900 through Yakuman), East/South round tempo, and cumulative UMA trajectories.
-- 🔗 **Direct Link:** [Open Full-Screen Power BI Report in New Tab](https://app.powerbi.com/view?r=eyJrIjoiNzhmNjgyOGQtNmEyZC00ZGQ4LWEzM2ItMTFhMjA0N2FmNzM1IiwidCI6IjdjNjZkMDU4LTZhODEtNDk3NS1hNjBiLWQ4NzFiZmY1MjhjMyJ9)
+-  **Page 1 – Main Stats:** Most common winning Yaku, overall hand outcomes (Ron, Tsumo, Exhaustive Draw), and league-wide Han averages.
+-  **Page 2 – Player Stats:** Full player leaderboard, 1st–4th rank placement distributions, Efficiency & Playstyle quadrant matrix, Riichi conversion, and Open Call conversion.
+- ️ **Page 3 – Match & Tempo Deep Dive:** Dealer vs. Non-Dealer scoring efficiency, winning hand value brackets (Under 3,900 through Yakuman), East/South round tempo, and cumulative UMA trajectories.
+-  **Direct Link:** [Open Full-Screen Power BI Report in New Tab](https://app.powerbi.com/view?r=eyJrIjoiNzhmNjgyOGQtNmEyZC00ZGQ4LWEzM2ItMTFhMjA0N2FmNzM1IiwidCI6IjdjNjZkMDU4LTZhODEtNDk3NS1hNjBiLWQ4NzFiZmY1MjhjMyJ9)
     """)
 
 # ==========================================
 # PAGE: PLAYER PROFILES
 # ==========================================
 elif page == "Player Profiles":
-    st.title("👤 Player Profile & Statistics")
+    st.title(" Player Profile & Statistics")
 
     profiles_df = load_player_profiles()
 
@@ -284,7 +276,7 @@ elif page == "Player Profiles":
 # PAGE: ALL-TIME HAND HISTORY
 # ==========================================
 elif page == "All-Time Hand History":
-    st.title("📚 All-Time Hand Archive")
+    st.title(" All-Time Hand Archive")
     st.markdown("A complete, running log of every hand played across all P League seasons.")
 
     all_hands_df = load_all_time_hands()
@@ -294,7 +286,7 @@ elif page == "All-Time Hand History":
         st.dataframe(all_hands_df.iloc[::-1], hide_index=True, use_container_width=True, height=700)
     else:
         st.info(
-            "⚠️ Could not find the 'All_Time_Hands' tab, or it is currently empty. Make sure the VSTACK formula is working in Google Sheets!"
+            "⚠ Could not find the 'All_Time_Hands' tab, or it is currently empty. Make sure the VSTACK formula is working in Google Sheets!"
         )
 
 # ==========================================
